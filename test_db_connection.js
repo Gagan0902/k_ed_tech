@@ -1,6 +1,6 @@
 const mysql = require('mysql2/promise');
 const { URL } = require('url');
-require('dotenv').config({ path: 'c:/Users/ARYAN/Desktop/ked/backend/.env' });
+require('dotenv').config({ path: 'c:/Users/kalal/OneDrive/Desktop/ked 3/ked/backend/.env' });
 
 async function testConnection() {
   const databaseUrl = process.env.DATABASE_URL;
